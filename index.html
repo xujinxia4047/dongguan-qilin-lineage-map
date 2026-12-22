@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive, source-coded prototype mapping Dongguan Qilin Dance inheritance bases, core inheritors, training models and school transmission links.">
+  <title>Dongguan Qilin Dance · Transmission Lineage Map</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-mark" aria-hidden="true">
+      <svg viewBox="0 0 80 80" role="img">
+        <path d="M40 6 67 21v30L40 74 13 51V21L40 6Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M40 18 58 28v20L40 59 22 48V28l18-10Z" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".7"/>
+        <circle cx="40" cy="36" r="7" fill="currentColor"/>
+        <path d="M25 50c8 8 22 9 32 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="header-copy">
+      <p class="eyebrow">Digital Heritage Lab · Prototype v0.1</p>
+      <h1>Dongguan Qilin Dance<br><em>Transmission Lineage Map</em></h1>
+      <p class="lede">An interactive, source-coded map of three representative inheritance bases, seven core inheritors, three transmission models, and school-training links.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="stat-strip" aria-label="Project summary">
+      <div class="stat"><strong>3</strong><span>Inheritance bases</span></div>
+      <div class="stat"><strong>7</strong><span>Core inheritors</span></div>
+      <div class="stat"><strong>3</strong><span>Training models</span></div>
+      <div class="stat"><strong>2</strong><span>School-training links</span></div>
+      <div class="stat"><strong>1</strong><span>Qilin-head craft node</span></div>
+      <div class="stat"><strong>1</strong><span>Collective next-gen node</span></div>
+    </section>
+
+    <section class="explorer-shell" aria-labelledby="explorer-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Explorer</p>
+          <h2 id="explorer-title">Read the network</h2>
+        </div>
+        <p class="section-note">Click a node to read its role and evidence. Drag or zoom the graph. Filter by base or node type.</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="Graph filters">
+        <div class="filter-group" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="Zhangmutou">Zhangmutou</button>
+          <button class="filter" data-filter="Qingxi">Qingxi</button>
+          <button class="filter" data-filter="Tangxia">Tangxia</button>
+          <button class="filter" data-filter="Core inheritor">Core inheritors</button>
+          <button class="filter" data-filter="Training model">Training models</button>
+          <button class="filter" data-filter="School transmission">School links</button>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">Search a person, base, or model</span>
+          <input id="search" type="search" placeholder="Search a person or base…" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="explorer-grid">
+        <div class="graph-card">
+          <div id="graph" class="graph" role="img" aria-label="Force-directed graph of Qilin Dance transmission relationships"></div>
+          <div class="graph-legend" id="legend" aria-label="Node categories"></div>
+        </div>
+        <aside class="detail-panel" aria-live="polite">
+          <div class="detail-topline">
+            <span class="detail-kicker" id="detail-category">Select a node</span>
+            <span class="detail-source-tag" id="detail-base"></span>
+          </div>
+          <h3 id="detail-name">Start with a base, a person, or a training model</h3>
+          <p class="detail-zh" id="detail-zh">点击节点查看人物与证据</p>
+          <p class="detail-description" id="detail-description">The graph separates documented affiliations, training models, school links, and the Qilin-head craft. It does not invent a master–disciple link where the source only names a core inheritor.</p>
+          <div class="detail-meta" id="detail-role-wrap">
+            <span class="meta-label">Role</span>
+            <span id="detail-role">—</span>
+          </div>
+          <div class="detail-meta">
+            <span class="meta-label">Evidence</span>
+            <span id="detail-evidence">—</span>
+          </div>
+          <div class="detail-actions">
+            <button id="focus-neighbors" class="text-button" type="button">Highlight neighbors</button>
+            <button id="reset-view" class="text-button" type="button">Reset view</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="timeline-section" aria-labelledby="timeline-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Context</p>
+          <h2 id="timeline-title">A short transmission timeline</h2>
+        </div>
+        <p class="section-note">Dates below are limited to events stated in the source materials. The timeline is context, not a complete institutional history.</p>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="notes-grid" aria-label="Method and limitations">
+      <article class="note-card">
+        <p class="eyebrow">What this map shows</p>
+        <h3>Affiliation, models, and documented links</h3>
+        <p>The current graph records three representative bases, the core inheritors named in the thesis table, each base's training model, two 1+1+1 teacher-training links, the Qilin-head craft, and a collective next-generation node.</p>
+      </article>
+      <article class="note-card note-card-accent">
+        <p class="eyebrow">What this map does not show</p>
+        <h3>No invented genealogy</h3>
+        <p>It does not claim a complete bloodline, a complete master–disciple tree, or a chronological succession of every inheritor. Further names and relationships should be added only when supported by an interview, article, archive, or other citable source.</p>
+      </article>
+      <article class="note-card">
+        <p class="eyebrow">Source trail</p>
+        <h3>Fieldwork + thesis + craft source</h3>
+        <p>The core dataset comes from Jinxia Xu's 2026 undergraduate thesis on Qilin Dance inheritance bases in Dongguan (fieldwork 2025–2026). A separate field-research source on Zhangmutou Qilin-head craft supports the craft node.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dongguan Qilin Dance · Transmission Lineage Map · Prototype v0.1</p>
+    <p class="footer-note">Built as an editable digital-heritage prototype. See README.md for data scope, sources, and update instructions.</p>
+  </footer>
+
+  <script src="assets/echarts.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
